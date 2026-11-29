@@ -216491,7 +216491,7 @@
         "aliasOf": "vc-overview-1.0-20260618"
     },
     "vc-recognized-entities-1.0": {
-        "rawDate": "2026-11-28",
+        "rawDate": "2026-11-29",
         "href": "https://www.w3.org/TR/vc-recognized-entities-1.0/",
         "title": "Recognized Entities v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/",
@@ -304943,7 +304943,7 @@
         "isSeriesAlias": true
     },
     "yaml-ld-10": {
-        "rawDate": "2026-10-24",
+        "rawDate": "2026-11-29",
         "href": "https://www.w3.org/TR/yaml-ld-10/",
         "title": "YAML-LD 1.0",
         "edDraft": "https://w3c.github.io/yaml-ld/",
