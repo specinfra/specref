@@ -73067,7 +73067,7 @@
         ],
         "href": "https://www.w3.org/TR/did-resolution-1.0/",
         "title": "Decentralized Identifier Resolution (DID Resolution) v1",
-        "rawDate": "2026-11-27",
+        "rawDate": "2026-11-28",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/did-resolution/",
@@ -216491,7 +216491,7 @@
         "aliasOf": "vc-overview-1.0-20260618"
     },
     "vc-recognized-entities-1.0": {
-        "rawDate": "2026-11-25",
+        "rawDate": "2026-11-28",
         "href": "https://www.w3.org/TR/vc-recognized-entities-1.0/",
         "title": "Recognized Entities v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/",
@@ -216625,7 +216625,7 @@
         "isSeriesAlias": true
     },
     "vc-recognized-entities-threat-model-1.0": {
-        "rawDate": "2026-11-16",
+        "rawDate": "2026-11-28",
         "href": "https://www.w3.org/TR/vc-recognized-entities-threat-model-1.0/",
         "title": "Recognized Entities Threat Model v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/threat-model/",
