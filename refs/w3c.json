@@ -74821,7 +74821,7 @@
         "repository": "https://github.com/w3c/differential-privacy-guidance"
     },
     "digital-credentials": {
-        "rawDate": "2026-11-29",
+        "rawDate": "2026-11-30",
         "href": "https://www.w3.org/TR/digital-credentials/",
         "title": "Digital Credentials",
         "edDraft": "https://w3c-fedid.github.io/digital-credentials/",
@@ -178612,7 +178612,7 @@
                 "source": "https://api.w3.org/specifications/screen-orientation/versions/20260806"
             }
         },
-        "rawDate": "2026-11-26",
+        "rawDate": "2026-11-30",
         "source": "https://api.w3.org/specifications/screen-orientation",
         "edDraft": "https://w3c.github.io/screen-orientation/",
         "repository": "https://github.com/w3c/screen-orientation"
