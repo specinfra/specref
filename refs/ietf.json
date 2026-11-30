@@ -3966,6 +3966,20 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10084": {
+        "rfcNumber": "RFC10084",
+        "href": "https://www.rfc-editor.org/info/rfc10084/",
+        "title": "Quality of Outcome (QoO)",
+        "authors": [
+            "B. I. Teigen Monclair",
+            "M. Olden",
+            "I. Kunze, Ed."
+        ],
+        "rawDate": "2026-11",
+        "status": "Informational",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10087": {
         "rfcNumber": "RFC10087",
         "href": "https://www.rfc-editor.org/info/rfc10087/",
