@@ -3735,6 +3735,22 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10064": {
+        "rfcNumber": "RFC10064",
+        "href": "https://www.rfc-editor.org/info/rfc10064/",
+        "title": "A YANG Data Model for the RFC 9543 Network Slice Service",
+        "authors": [
+            "B. Wu",
+            "D. Dhody",
+            "R. Rokui",
+            "T. Saad",
+            "J. Mullooly"
+        ],
+        "rawDate": "2026-11",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10065": {
         "rfcNumber": "RFC10065",
         "href": "https://www.rfc-editor.org/info/rfc10065/",
@@ -3928,6 +3944,22 @@
             "J. Gray",
             "J. Klaußner",
             "D. Van Geest"
+        ],
+        "rawDate": "2026-11",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
+    "rfc10083": {
+        "rfcNumber": "RFC10083",
+        "href": "https://www.rfc-editor.org/info/rfc10083/",
+        "title": "A YANG Data Model for Automatic Multicast Tunneling (AMT)",
+        "authors": [
+            "Y. Liu, Ed.",
+            "C. Lin, Ed.",
+            "Z. Zhang",
+            "X. Geng",
+            "V. Kumar Nagaraj"
         ],
         "rawDate": "2026-11",
         "status": "Proposed Standard",
