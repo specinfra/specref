@@ -3795,6 +3795,22 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10068": {
+        "rfcNumber": "RFC10068",
+        "href": "https://www.rfc-editor.org/info/rfc10068/",
+        "title": "Path Computation Element Communication Protocol (PCEP) extensions for Circuit Style Policies",
+        "authors": [
+            "S. Sidor",
+            "P. Maheshwari",
+            "A. Stone",
+            "L. Jalil",
+            "S. Peng"
+        ],
+        "rawDate": "2026-11",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10069": {
         "rfcNumber": "RFC10069",
         "href": "https://www.rfc-editor.org/info/rfc10069/",
@@ -3871,6 +3887,23 @@
         ],
         "rawDate": "2026-10",
         "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
+    "rfc10076": {
+        "rfcNumber": "RFC10076",
+        "href": "https://www.rfc-editor.org/info/rfc10076/",
+        "title": "Prioritizing Known-Local IPv6 ULAs Through Address Selection Policy",
+        "authors": [
+            "N. Buraglio",
+            "T. Chown",
+            "J. Duncan"
+        ],
+        "rawDate": "2026-11",
+        "status": "Proposed Standard",
+        "updates": [
+            "RFC6724"
+        ],
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -3977,6 +4010,22 @@
         ],
         "rawDate": "2026-11",
         "status": "Informational",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
+    "rfc10086": {
+        "rfcNumber": "RFC10086",
+        "href": "https://www.rfc-editor.org/info/rfc10086/",
+        "title": "Adaptive Subscription to YANG Notifications",
+        "authors": [
+            "Q. Wu",
+            "P. Liu",
+            "Q. Ma",
+            "W. Wang",
+            "Z. Niu"
+        ],
+        "rawDate": "2026-11",
+        "status": "Experimental",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -4111,6 +4160,20 @@
         "obsoletes": [
             "RFC990"
         ],
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
+    "rfc10102": {
+        "rfcNumber": "RFC10102",
+        "href": "https://www.rfc-editor.org/info/rfc10102/",
+        "title": "Guidance to Avoid Carrying Resource Public Key Infrastructure (RPKI) Validation States in BGP Path Attributes",
+        "authors": [
+            "J. Snijders",
+            "T. Fiebig",
+            "M. A. Stucchi"
+        ],
+        "rawDate": "2026-11",
+        "status": "Best Current Practice",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -99813,6 +99876,9 @@
         ],
         "rawDate": "2012-09",
         "status": "Proposed Standard",
+        "updatedBy": [
+            "RFC10076"
+        ],
         "obsoletes": [
             "RFC3484"
         ],
