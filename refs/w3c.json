@@ -28319,7 +28319,7 @@
         ],
         "href": "https://www.w3.org/TR/adlm-gap/",
         "title": "Adlam Gap Analysis",
-        "rawDate": "2026-09-08",
+        "rawDate": "2026-12-02",
         "status": "DNOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/afrlreq/gap-analysis/adlm-gap",
@@ -43106,7 +43106,7 @@
         ],
         "href": "https://www.w3.org/TR/clreq-gap/",
         "title": "Chinese Layout Gap Analysis",
-        "rawDate": "2025-10-31",
+        "rawDate": "2026-12-02",
         "status": "DNOTE",
         "publisher": "W3C",
         "edDraft": "https://www.w3.org/International/clreq/gap-analysis/",
@@ -50753,7 +50753,7 @@
         ],
         "href": "https://www.w3.org/TR/css-color-4/",
         "title": "CSS Color Module Level 4",
-        "rawDate": "2026-11-23",
+        "rawDate": "2026-12-01",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://drafts.csswg.org/css-color-4/",
@@ -74821,7 +74821,7 @@
         "repository": "https://github.com/w3c/differential-privacy-guidance"
     },
     "digital-credentials": {
-        "rawDate": "2026-11-30",
+        "rawDate": "2026-12-01",
         "href": "https://www.w3.org/TR/digital-credentials/",
         "title": "Digital Credentials",
         "edDraft": "https://w3c-fedid.github.io/digital-credentials/",
@@ -84561,7 +84561,7 @@
         "repository": "https://github.com/w3c/epub-specs"
     },
     "epub-34": {
-        "rawDate": "2026-11-25",
+        "rawDate": "2026-12-01",
         "href": "https://www.w3.org/TR/epub-34/",
         "title": "EPUB 3.4",
         "edDraft": "https://w3c.github.io/epub-specs/epub34/authoring/",
@@ -120215,7 +120215,7 @@
         ],
         "href": "https://www.w3.org/TR/jpan-gap/",
         "title": "Japanese Gap Analysis",
-        "rawDate": "2026-11-19",
+        "rawDate": "2026-12-02",
         "status": "DNOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/jlreq/gap-analysis/",
@@ -140444,7 +140444,7 @@
         ],
         "href": "https://www.w3.org/TR/nkoo-gap/",
         "title": "N’Ko Gap Analysis",
-        "rawDate": "2026-09-08",
+        "rawDate": "2026-12-02",
         "status": "DNOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/afrlreq/gap-analysis/nkoo-gap",
@@ -207428,7 +207428,7 @@
         "repository": "https://github.com/w3c/vc-data-integrity"
     },
     "vc-data-integrity-1.1": {
-        "rawDate": "2026-11-23",
+        "rawDate": "2026-12-01",
         "href": "https://www.w3.org/TR/vc-data-integrity-1.1/",
         "title": "Verifiable Credential Data Integrity 1.1",
         "edDraft": "https://w3c.github.io/vc-data-integrity/",
@@ -216491,7 +216491,7 @@
         "aliasOf": "vc-overview-1.0-20260618"
     },
     "vc-recognized-entities-1.0": {
-        "rawDate": "2026-11-30",
+        "rawDate": "2026-12-02",
         "href": "https://www.w3.org/TR/vc-recognized-entities-1.0/",
         "title": "Recognized Entities v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/",
@@ -216625,7 +216625,7 @@
         "isSeriesAlias": true
     },
     "vc-recognized-entities-threat-model-1.0": {
-        "rawDate": "2026-11-28",
+        "rawDate": "2026-12-01",
         "href": "https://www.w3.org/TR/vc-recognized-entities-threat-model-1.0/",
         "title": "Recognized Entities Threat Model v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/threat-model/",
@@ -216657,7 +216657,7 @@
         "repository": "https://github.com/w3c/vc-recognized-entities"
     },
     "vc-render-method": {
-        "rawDate": "2026-10-13",
+        "rawDate": "2026-12-01",
         "href": "https://www.w3.org/TR/vc-render-method/",
         "title": "Verifiable Credential Rendering Methods v1.0",
         "edDraft": "https://w3c.github.io/vc-render-method/",
@@ -219769,7 +219769,7 @@
         "aliasOf": "vocab-ssn-2017-20171019"
     },
     "vocab-ssn-2023": {
-        "rawDate": "2026-11-19",
+        "rawDate": "2026-12-02",
         "href": "https://www.w3.org/TR/vocab-ssn-2023/",
         "title": "Semantic Sensor Network Ontology - 2023 Edition",
         "edDraft": "https://w3c.github.io/sdw-sosa-ssn/ssn/",
@@ -222740,7 +222740,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-core-2/",
         "title": "WebAssembly Core Specification",
-        "rawDate": "2026-11-30",
+        "rawDate": "2026-12-01",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/core/bikeshed/",
@@ -223861,7 +223861,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-js-api-2/",
         "title": "WebAssembly JavaScript Interface",
-        "rawDate": "2026-11-30",
+        "rawDate": "2026-12-01",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/js-api/",
@@ -225323,7 +225323,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-web-api-2/",
         "title": "WebAssembly Web API",
-        "rawDate": "2026-11-30",
+        "rawDate": "2026-12-01",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/web-api/",
@@ -278811,7 +278811,7 @@
         ],
         "href": "https://www.w3.org/TR/webxrlayers-1/",
         "title": "WebXR Layers API Level 1",
-        "rawDate": "2026-11-25",
+        "rawDate": "2026-12-02",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://immersive-web.github.io/layers/",

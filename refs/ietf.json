@@ -60284,6 +60284,7 @@
         ],
         "rawDate": "2006-02",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc4331",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -62825,6 +62826,7 @@
         ],
         "rawDate": "2006-07",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc4481",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -62837,6 +62839,7 @@
         ],
         "rawDate": "2006-07",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc4482",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -64367,6 +64370,7 @@
         ],
         "rawDate": "2006-08",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc4575",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -64602,6 +64606,7 @@
         ],
         "rawDate": "2006-07",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc4589",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -75741,6 +75746,7 @@
         ],
         "rawDate": "2008-09",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc5262",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -77398,6 +77404,7 @@
         ],
         "rawDate": "2008-10",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc5361",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -77465,6 +77472,7 @@
         ],
         "rawDate": "2008-10",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc5366",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -86294,6 +86302,7 @@
         ],
         "rawDate": "2010-07",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc5901",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -87333,6 +87342,7 @@
         ],
         "rawDate": "2010-09",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc5962",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -88357,6 +88367,7 @@
         ],
         "rawDate": "2010-10",
         "status": "Experimental",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc6023",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -96297,6 +96308,7 @@
         ],
         "rawDate": "2012-03",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc6502",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -99914,6 +99926,7 @@
         "obsoletes": [
             "RFC3926"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc6726",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -101080,6 +101093,7 @@
         ],
         "rawDate": "2012-12",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc6796",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -101954,6 +101968,7 @@
             "RFC4776",
             "RFC5222"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc6848",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -105661,6 +105676,7 @@
         ],
         "rawDate": "2013-11",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc7071",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -107786,6 +107802,7 @@
         ],
         "rawDate": "2014-04",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc7199",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -110953,6 +110970,7 @@
         ],
         "rawDate": "2014-11",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc7383",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -118355,6 +118373,7 @@
         ],
         "rawDate": "2016-03",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc7808",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -118896,6 +118915,7 @@
             "RFC5985",
             "RFC6881"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc7840",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -127779,6 +127799,7 @@
         ],
         "rawDate": "2018-03",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc8347",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -129502,6 +129523,7 @@
         ],
         "rawDate": "2018-08",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc8443",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -130715,6 +130737,7 @@
         ],
         "rawDate": "2019-01",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc8513",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -133423,6 +133446,7 @@
         ],
         "rawDate": "2019-11",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc8676",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -136795,6 +136819,7 @@
         "updates": [
             "RFC4975"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc8873",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -143278,6 +143303,7 @@
         ],
         "rawDate": "2022-06",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9246",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -145962,6 +145988,7 @@
         ],
         "rawDate": "2023-11",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9403",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -150807,6 +150834,7 @@
         ],
         "rawDate": "2024-12",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9684",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -154585,6 +154613,7 @@
         ],
         "rawDate": "2025-12",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9903",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
