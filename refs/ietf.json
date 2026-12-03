@@ -4045,6 +4045,20 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10088": {
+        "rfcNumber": "RFC10088",
+        "href": "https://www.rfc-editor.org/info/rfc10088/",
+        "title": "Communicating Proxy Configurations in Provisioning Domains",
+        "authors": [
+            "T. Pauly",
+            "D. Damjanovic",
+            "Y. Rosomakho"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc1009": {
         "rfcNumber": "RFC1009",
         "href": "https://www.rfc-editor.org/info/rfc1009/",
