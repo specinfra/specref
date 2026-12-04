@@ -50753,7 +50753,7 @@
         ],
         "href": "https://www.w3.org/TR/css-color-4/",
         "title": "CSS Color Module Level 4",
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-04",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://drafts.csswg.org/css-color-4/",
@@ -51280,7 +51280,7 @@
         ],
         "href": "https://www.w3.org/TR/css-color-5/",
         "title": "CSS Color Module Level 5",
-        "rawDate": "2026-12-03",
+        "rawDate": "2026-12-04",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://drafts.csswg.org/css-color-5/",
@@ -67061,11 +67061,12 @@
     },
     "design-principles": {
         "authors": [
+            "Brian Kardell",
             "Jeffrey Yasskin"
         ],
         "href": "https://www.w3.org/TR/design-principles/",
         "title": "Web Platform Design Principles",
-        "rawDate": "2026-12-03",
+        "rawDate": "2026-12-04",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3ctag.github.io/design-principles/",
@@ -67645,6 +67646,21 @@
                     "https://www.w3.org/2001/tag/"
                 ],
                 "source": "https://api.w3.org/specifications/design-principles/versions/20261203"
+            },
+            "20261204": {
+                "authors": [
+                    "Brian Kardell",
+                    "Jeffrey Yasskin"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-design-principles-20261204/",
+                "title": "Web Platform Design Principles",
+                "rawDate": "2026-12-04",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/2001/tag/"
+                ],
+                "source": "https://api.w3.org/specifications/design-principles/versions/20261204"
             }
         },
         "repository": "https://github.com/w3ctag/design-principles"
@@ -74835,7 +74851,7 @@
         "repository": "https://github.com/w3c/differential-privacy-guidance"
     },
     "digital-credentials": {
-        "rawDate": "2026-12-03",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/digital-credentials/",
         "title": "Digital Credentials",
         "edDraft": "https://w3c-fedid.github.io/digital-credentials/",
@@ -105345,7 +105361,7 @@
         ],
         "href": "https://www.w3.org/TR/html-aam-1.0/",
         "title": "HTML Accessibility API Mappings 1.0",
-        "rawDate": "2026-10-26",
+        "rawDate": "2026-12-04",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/aria/html-aam/",
@@ -277209,7 +277225,7 @@
         ],
         "href": "https://www.w3.org/TR/webxr/",
         "title": "WebXR Device API",
-        "rawDate": "2026-11-09",
+        "rawDate": "2026-12-04",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://immersive-web.github.io/webxr/",
