@@ -6841,7 +6841,7 @@
                 "source": "https://api.w3.org/specifications/FileAPI/versions/20260912"
             }
         },
-        "rawDate": "2026-11-22",
+        "rawDate": "2026-12-04",
         "source": "https://api.w3.org/specifications/FileAPI",
         "edDraft": "https://w3c.github.io/FileAPI/",
         "repository": "https://github.com/w3c/FileAPI"
@@ -30668,7 +30668,7 @@
         ],
         "href": "https://www.w3.org/TR/appmanifest/",
         "title": "Web Application Manifest",
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-04",
         "status": "WD",
         "publisher": "W3C",
         "deliveredBy": [
@@ -65571,7 +65571,7 @@
         ],
         "href": "https://www.w3.org/TR/dapt/",
         "title": "Dubbing and Audio description Profiles of TTML2",
-        "rawDate": "2026-06-26",
+        "rawDate": "2026-12-04",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/dapt/",
@@ -78323,7 +78323,7 @@
         "repository": "https://github.com/w3c/dxwg"
     },
     "dx-prof-1.0": {
-        "rawDate": "2026-11-11",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/dx-prof-1.0/",
         "title": "The Profiles Vocabulary 1.0",
         "edDraft": "https://w3c.github.io/dx-prof/prof/",
@@ -167175,7 +167175,7 @@
         "repository": "https://github.com/w3c/rdf-new"
     },
     "rdf12-primer": {
-        "rawDate": "2026-11-19",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/rdf12-primer/",
         "title": "RDF 1.2 Primer",
         "edDraft": "https://w3c.github.io/rdf-primer/spec/",
@@ -207442,7 +207442,7 @@
         "repository": "https://github.com/w3c/vc-data-integrity"
     },
     "vc-data-integrity-1.1": {
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/vc-data-integrity-1.1/",
         "title": "Verifiable Credential Data Integrity 1.1",
         "edDraft": "https://w3c.github.io/vc-data-integrity/",
