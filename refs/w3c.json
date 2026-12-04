@@ -45380,7 +45380,7 @@
         ],
         "href": "https://www.w3.org/TR/core-aam-1.2/",
         "title": "Core Accessibility API Mappings 1.2",
-        "rawDate": "2026-11-05",
+        "rawDate": "2026-12-03",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/aria/core-aam/",
@@ -51280,7 +51280,7 @@
         ],
         "href": "https://www.w3.org/TR/css-color-5/",
         "title": "CSS Color Module Level 5",
-        "rawDate": "2026-11-16",
+        "rawDate": "2026-12-03",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://drafts.csswg.org/css-color-5/",
@@ -53234,12 +53234,12 @@
     },
     "css-display-4": {
         "authors": [
-            "Elika Etemad",
-            "Tab Atkins Jr."
+            "Tab Atkins Jr.",
+            "Elika Etemad"
         ],
         "href": "https://www.w3.org/TR/css-display-4/",
         "title": "CSS Display Module Level 4",
-        "rawDate": "2025-11-06",
+        "rawDate": "2026-12-03",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://drafts.csswg.org/css-display-4/",
@@ -54031,7 +54031,7 @@
         ],
         "href": "https://www.w3.org/TR/css-fonts-4/",
         "title": "CSS Fonts Module Level 4",
-        "rawDate": "2026-12-02",
+        "rawDate": "2026-12-03",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://drafts.csswg.org/css-fonts-4/",
@@ -67065,7 +67065,7 @@
         ],
         "href": "https://www.w3.org/TR/design-principles/",
         "title": "Web Platform Design Principles",
-        "rawDate": "2026-11-24",
+        "rawDate": "2026-12-03",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3ctag.github.io/design-principles/",
@@ -67631,6 +67631,20 @@
                     "https://www.w3.org/2001/tag/"
                 ],
                 "source": "https://api.w3.org/specifications/design-principles/versions/20261124"
+            },
+            "20261203": {
+                "authors": [
+                    "Jeffrey Yasskin"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-design-principles-20261203/",
+                "title": "Web Platform Design Principles",
+                "rawDate": "2026-12-03",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/2001/tag/"
+                ],
+                "source": "https://api.w3.org/specifications/design-principles/versions/20261203"
             }
         },
         "repository": "https://github.com/w3ctag/design-principles"
@@ -84561,7 +84575,7 @@
         "repository": "https://github.com/w3c/epub-specs"
     },
     "epub-34": {
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-03",
         "href": "https://www.w3.org/TR/epub-34/",
         "title": "EPUB 3.4",
         "edDraft": "https://w3c.github.io/epub-specs/epub34/authoring/",
@@ -122709,7 +122723,7 @@
         ],
         "href": "https://www.w3.org/TR/largest-contentful-paint/",
         "title": "Largest Contentful Paint",
-        "rawDate": "2026-12-02",
+        "rawDate": "2026-12-03",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/largest-contentful-paint/",
@@ -125202,7 +125216,7 @@
         "isSeriesAlias": true
     },
     "lws10-authn-openid": {
-        "rawDate": "2026-11-16",
+        "rawDate": "2026-12-03",
         "href": "https://www.w3.org/TR/lws10-authn-openid/",
         "title": "LWS 1.0 Authentication Suite: OpenID Connect",
         "edDraft": "https://w3c.github.io/lws-protocol/lws10-authn-openid/",
@@ -125486,7 +125500,7 @@
         "isRetired": true
     },
     "lws10-core": {
-        "rawDate": "2026-11-23",
+        "rawDate": "2026-12-03",
         "href": "https://www.w3.org/TR/lws10-core/",
         "title": "Linked Web Storage Protocol 1.0",
         "edDraft": "https://w3c.github.io/lws-protocol/lws10-core/",
@@ -184639,7 +184653,7 @@
         "isSeriesAlias": true
     },
     "shacl12-core": {
-        "rawDate": "2026-11-26",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/shacl12-core/",
         "title": "SHACL 1.2 Core",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-core/",
@@ -185578,7 +185592,7 @@
         "repository": "https://github.com/w3c/data-shapes"
     },
     "shacl12-inference-rules": {
-        "rawDate": "2026-11-23",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/shacl12-inference-rules/",
         "title": "SHACL 1.2 Inference Rules",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-inference-rules/",
@@ -185703,7 +185717,7 @@
         "repository": "https://github.com/w3c/data-shapes"
     },
     "shacl12-profiling": {
-        "rawDate": "2026-11-25",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/shacl12-profiling/",
         "title": "SHACL 1.2 Profiling",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-profiling/",
@@ -205931,7 +205945,7 @@
         "repository": "https://github.com/w3c/vc-bitstring-status-list"
     },
     "vc-confidence-method": {
-        "rawDate": "2026-10-22",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/vc-confidence-method/",
         "title": "Verifiable Credential Confidence Methods v1.0",
         "edDraft": "https://w3c.github.io/vc-confidence-method/",
@@ -219769,7 +219783,7 @@
         "aliasOf": "vocab-ssn-2017-20171019"
     },
     "vocab-ssn-2023": {
-        "rawDate": "2026-12-02",
+        "rawDate": "2026-12-04",
         "href": "https://www.w3.org/TR/vocab-ssn-2023/",
         "title": "Semantic Sensor Network Ontology - 2023 Edition",
         "edDraft": "https://w3c.github.io/sdw-sosa-ssn/ssn/",
@@ -222740,7 +222754,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-core-2/",
         "title": "WebAssembly Core Specification",
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-03",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/core/bikeshed/",
@@ -223861,7 +223875,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-js-api-2/",
         "title": "WebAssembly JavaScript Interface",
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-03",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/js-api/",
@@ -225323,7 +225337,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-web-api-2/",
         "title": "WebAssembly Web API",
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-03",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/web-api/",
@@ -278811,7 +278825,7 @@
         ],
         "href": "https://www.w3.org/TR/webxrlayers-1/",
         "title": "WebXR Layers API Level 1",
-        "rawDate": "2026-12-02",
+        "rawDate": "2026-12-04",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://immersive-web.github.io/layers/",

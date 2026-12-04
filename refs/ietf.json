@@ -4142,6 +4142,25 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10099": {
+        "rfcNumber": "RFC10099",
+        "href": "https://www.rfc-editor.org/info/rfc10099/",
+        "title": "YANG Metadata Annotation for the Immutable Flag",
+        "authors": [
+            "Q. Ma, Ed.",
+            "Q. Wu",
+            "B. Lengyel, Ed.",
+            "H. Li"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "updates": [
+            "RFC8040",
+            "RFC8526"
+        ],
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc101": {
         "rfcNumber": "RFC101",
         "href": "https://www.rfc-editor.org/info/rfc101/",
@@ -122469,7 +122488,8 @@
         "rawDate": "2017-01",
         "status": "Proposed Standard",
         "updatedBy": [
-            "RFC8527"
+            "RFC8527",
+            "RFC10099"
         ],
         "hasErrata": "https://www.rfc-editor.org/errata/rfc8040",
         "publisher": "IETF",
@@ -130934,6 +130954,9 @@
         ],
         "rawDate": "2019-03",
         "status": "Proposed Standard",
+        "updatedBy": [
+            "RFC10099"
+        ],
         "updates": [
             "RFC6241",
             "RFC7950"
