@@ -183778,7 +183778,7 @@
         ],
         "href": "https://www.w3.org/TR/service-workers/",
         "title": "Service Workers Nightly",
-        "rawDate": "2026-11-23",
+        "rawDate": "2026-12-07",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/ServiceWorker/",
@@ -193698,7 +193698,7 @@
         "repository": "https://github.com/w3c/sparql-results-xml"
     },
     "sparql12-rl": {
-        "rawDate": "2026-11-26",
+        "rawDate": "2026-12-07",
         "href": "https://www.w3.org/TR/sparql12-rl/",
         "title": "SPARQL 1.2 RL",
         "edDraft": "https://w3c.github.io/data-shapes/sparql12-rl/",
@@ -207458,7 +207458,7 @@
         "repository": "https://github.com/w3c/vc-data-integrity"
     },
     "vc-data-integrity-1.1": {
-        "rawDate": "2026-12-05",
+        "rawDate": "2026-12-07",
         "href": "https://www.w3.org/TR/vc-data-integrity-1.1/",
         "title": "Verifiable Credential Data Integrity 1.1",
         "edDraft": "https://w3c.github.io/vc-data-integrity/",
@@ -212694,7 +212694,7 @@
         "repository": "https://github.com/w3c/vc-di-ecdsa"
     },
     "vc-di-ecdsa-1.1": {
-        "rawDate": "2026-09-16",
+        "rawDate": "2026-12-07",
         "href": "https://www.w3.org/TR/vc-di-ecdsa-1.1/",
         "title": "Data Integrity ECDSA Cryptosuites v1.1",
         "edDraft": "https://w3c.github.io/vc-di-ecdsa/",
@@ -213577,7 +213577,7 @@
         "repository": "https://github.com/w3c/vc-di-eddsa"
     },
     "vc-di-eddsa-1.1": {
-        "rawDate": "2026-04-16",
+        "rawDate": "2026-12-07",
         "href": "https://www.w3.org/TR/vc-di-eddsa-1.1/",
         "title": "Data Integrity EdDSA Cryptosuites v1.1",
         "edDraft": "https://w3c.github.io/vc-di-eddsa/",
@@ -213601,11 +213601,11 @@
                 "source": "https://api.w3.org/specifications/vc-di-eddsa-1.1/versions/20260416"
             }
         },
-        "status": "FPWD",
+        "status": "WD",
         "authors": [
             "Manu Sporny",
-            "Ted Thibodeau Jr",
-            "Greg Bernstein"
+            "Greg Bernstein",
+            "Ted Thibodeau Jr"
         ],
         "deliveredBy": [
             "https://www.w3.org/groups/wg/vc/"
@@ -216521,7 +216521,7 @@
         "aliasOf": "vc-overview-1.0-20260618"
     },
     "vc-recognized-entities-1.0": {
-        "rawDate": "2026-12-02",
+        "rawDate": "2026-12-07",
         "href": "https://www.w3.org/TR/vc-recognized-entities-1.0/",
         "title": "Recognized Entities v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/",
@@ -216942,7 +216942,7 @@
         "isSeriesAlias": true
     },
     "vcalm-1.0": {
-        "rawDate": "2026-11-17",
+        "rawDate": "2026-12-07",
         "href": "https://www.w3.org/TR/vcalm-1.0/",
         "title": "VCALM v1.0",
         "edDraft": "https://w3c.github.io/vcalm/",
