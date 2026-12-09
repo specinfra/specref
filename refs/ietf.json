@@ -19139,6 +19139,7 @@
         "obsoletes": [
             "RFC1449"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc1906",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -149164,6 +149165,7 @@
         ],
         "rawDate": "2024-06",
         "status": "Informational",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9583",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
