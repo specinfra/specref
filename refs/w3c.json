@@ -96958,6 +96958,38 @@
         "edDraft": "https://drafts.csswg.org/filter-effects-1/",
         "repository": "https://github.com/w3c/fxtf-drafts"
     },
+    "filter-effects-2": {
+        "rawDate": "2026-11-24",
+        "href": "https://www.w3.org/TR/filter-effects-2/",
+        "title": "Filter Effects Module Level 2",
+        "edDraft": "https://drafts.csswg.org/filter-effects-2/",
+        "publisher": "W3C",
+        "source": "https://api.w3.org/specifications/filter-effects-2",
+        "versions": {
+            "20261124": {
+                "authors": [
+                    "Chris Harrelson"
+                ],
+                "href": "https://www.w3.org/TR/2026/WD-filter-effects-2-20261124/",
+                "title": "Filter Effects Module Level 2",
+                "rawDate": "2026-11-24",
+                "status": "FPWD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/css/"
+                ],
+                "source": "https://api.w3.org/specifications/filter-effects-2/versions/20261124"
+            }
+        },
+        "status": "FPWD",
+        "authors": [
+            "Chris Harrelson"
+        ],
+        "deliveredBy": [
+            "https://www.w3.org/groups/wg/css/"
+        ],
+        "repository": "https://github.com/w3c/csswg-drafts"
+    },
     "findtext": {
         "authors": [
             "Doug Schepers"
@@ -141377,7 +141409,7 @@
         ],
         "href": "https://www.w3.org/TR/openscreen-application/",
         "title": "Open Screen Application Protocol",
-        "rawDate": "2026-12-08",
+        "rawDate": "2026-12-09",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/openscreenprotocol/application.html",
@@ -152288,6 +152320,42 @@
                 "source": "https://api.w3.org/specifications/poi-core/versions/20110512"
             }
         }
+    },
+    "pointer-animations": {
+        "aliasOf": "pointer-animations-1",
+        "isSeriesAlias": true
+    },
+    "pointer-animations-1": {
+        "rawDate": "2026-11-24",
+        "href": "https://www.w3.org/TR/pointer-animations-1/",
+        "title": "Pointer-driven Animations Module Level 1",
+        "edDraft": "https://drafts.csswg.org/pointer-animations-1/",
+        "publisher": "W3C",
+        "source": "https://api.w3.org/specifications/pointer-animations-1",
+        "versions": {
+            "20261124": {
+                "authors": [
+                    "Yehonatan Daniv"
+                ],
+                "href": "https://www.w3.org/TR/2026/WD-pointer-animations-1-20261124/",
+                "title": "Pointer-driven Animations Module Level 1",
+                "rawDate": "2026-11-24",
+                "status": "FPWD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/css/"
+                ],
+                "source": "https://api.w3.org/specifications/pointer-animations-1/versions/20261124"
+            }
+        },
+        "status": "FPWD",
+        "authors": [
+            "Yehonatan Daniv"
+        ],
+        "deliveredBy": [
+            "https://www.w3.org/groups/wg/css/"
+        ],
+        "repository": "https://github.com/w3c/csswg-drafts"
     },
     "pointerevents": {
         "aliasOf": "pointerevents4",
@@ -193170,7 +193238,7 @@
         ],
         "href": "https://www.w3.org/TR/sparql12-results-json/",
         "title": "SPARQL 1.2 Query Results JSON Format",
-        "rawDate": "2026-11-19",
+        "rawDate": "2026-12-09",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/sparql-results-json/spec/",
@@ -216521,7 +216589,7 @@
         "aliasOf": "vc-overview-1.0-20260618"
     },
     "vc-recognized-entities-1.0": {
-        "rawDate": "2026-12-07",
+        "rawDate": "2026-12-09",
         "href": "https://www.w3.org/TR/vc-recognized-entities-1.0/",
         "title": "Recognized Entities v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/",
@@ -216858,7 +216926,7 @@
         ],
         "href": "https://www.w3.org/TR/vc-use-cases/",
         "title": "Verifiable Credentials Use Cases",
-        "rawDate": "2026-03-18",
+        "rawDate": "2026-12-09",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/vc-use-cases/",
@@ -216933,6 +217001,21 @@
                     "https://www.w3.org/groups/wg/vc/"
                 ],
                 "source": "https://api.w3.org/specifications/vc-use-cases/versions/20260318"
+            },
+            "20261209": {
+                "authors": [
+                    "Joe Andrieu",
+                    "Kevin Dean"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-vc-use-cases-20261209/",
+                "title": "Verifiable Credentials Use Cases",
+                "rawDate": "2026-12-09",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/vc/"
+                ],
+                "source": "https://api.w3.org/specifications/vc-use-cases/versions/20261209"
             }
         },
         "repository": "https://github.com/w3c/vc-use-cases"
@@ -277073,7 +277156,7 @@
         ],
         "href": "https://www.w3.org/TR/webvmt/",
         "title": "WebVMT: The Web Video Map Tracks Format",
-        "rawDate": "2023-09-19",
+        "rawDate": "2026-12-09",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/sdw/proposals/geotagging/webvmt/",
@@ -277095,6 +277178,20 @@
                     "https://www.w3.org/2021/sdw"
                 ],
                 "source": "https://api.w3.org/specifications/webvmt/versions/20230919"
+            },
+            "20261209": {
+                "authors": [
+                    "Rob Smith"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-webvmt-20261209/",
+                "title": "WebVMT: The Web Video Map Tracks Format",
+                "rawDate": "2026-12-09",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/2021/sdw"
+                ],
+                "source": "https://api.w3.org/specifications/webvmt/versions/20261209"
             }
         },
         "repository": "https://github.com/w3c/sdw"

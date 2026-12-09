@@ -283,10 +283,10 @@
     "CONTAINER-TIMING": {
         "href": "https://w3c.github.io/container-timing/",
         "title": "Container Timing API",
-        "status": "Draft Community Group Report",
+        "status": "Editor's Draft",
         "publisher": "W3C",
         "deliveredBy": [
-            "https://www.w3.org/community/wicg/"
+            "https://www.w3.org/groups/wg/webperf/"
         ],
         "source": "https://raw.githubusercontent.com/w3c/browser-specs/web-specs%40latest/index.json",
         "repository": "https://github.com/w3c/container-timing"
@@ -1026,17 +1026,6 @@
         "source": "https://raw.githubusercontent.com/w3c/browser-specs/web-specs%40latest/index.json",
         "repository": "https://github.com/WICG/file-system-access"
     },
-    "FILTER-EFFECTS-2": {
-        "href": "https://drafts.csswg.org/filter-effects-2/",
-        "title": "Filter Effects Module Level 2",
-        "status": "Editor's Draft",
-        "publisher": "W3C",
-        "deliveredBy": [
-            "https://www.w3.org/groups/wg/css/"
-        ],
-        "source": "https://raw.githubusercontent.com/w3c/browser-specs/web-specs%40latest/index.json",
-        "repository": "https://github.com/w3c/csswg-drafts"
-    },
     "FIRST-PARTY-SETS": {
         "href": "https://wicg.github.io/first-party-sets/",
         "title": "User Agent Interaction with Related Website Sets",
@@ -1729,17 +1718,6 @@
         ],
         "source": "https://raw.githubusercontent.com/w3c/browser-specs/web-specs%40latest/index.json",
         "repository": "https://github.com/WICG/permissions-revoke"
-    },
-    "POINTER-ANIMATIONS-1": {
-        "href": "https://drafts.csswg.org/pointer-animations-1/",
-        "title": "Pointer-driven Animations Module Level 1",
-        "status": "Editor's Draft",
-        "publisher": "W3C",
-        "deliveredBy": [
-            "https://www.w3.org/groups/wg/css/"
-        ],
-        "source": "https://raw.githubusercontent.com/w3c/browser-specs/web-specs%40latest/index.json",
-        "repository": "https://github.com/w3c/csswg-drafts"
     },
     "PORTALS": {
         "href": "https://wicg.github.io/portals/",
@@ -3583,7 +3561,7 @@
     },
     "WEBGL_SHADER_PIXEL_LOCAL_STORAGE": {
         "href": "https://registry.khronos.org/webgl/extensions/WEBGL_shader_pixel_local_storage/",
-        "title": "WebGL WEBGL_shader_pixel_local_storage Extension Draft Specification",
+        "title": "WebGL WEBGL_shader_pixel_local_storage Extension Specification",
         "status": "Editor's Draft",
         "publisher": "Khronos Group",
         "deliveredBy": [
