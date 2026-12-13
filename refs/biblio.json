@@ -3759,7 +3759,7 @@
     },
     "RELAXNG-SCHEMA": {
         "title": "Information technology -- Document Schema Definition Language (DSDL) -- Part 2: Regular-grammar-based validation -- RELAX NG",
-        "href": "http://standards.iso.org/ittf/PubliclyAvailableStandards/c052348_ISO_IEC_19757-2_2008(E).zip",
+        "href": "https://www.iso.org/standard/52348.html",
         "publisher": "ISO/IEC",
         "date": "2008",
         "isoNumber": "ISO/IEC 19757-2:2008"
