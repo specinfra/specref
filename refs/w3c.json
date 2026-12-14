@@ -27126,7 +27126,7 @@
         },
         "repository": "https://github.com/w3c/wcag-act"
     },
-    "activitypub": {
+    "activitypub10": {
         "authors": [
             "Christopher Webber",
             "Jessica Tallon"
@@ -27337,6 +27337,52 @@
         "edDraft": "https://w3c.github.io/activitypub/",
         "repository": "https://github.com/w3c/activitypub",
         "hasErrata": "https://www.w3.org/wiki/ActivityPub_errata"
+    },
+    "activitypub": {
+        "aliasOf": "activitypub10",
+        "isSeriesAlias": true
+    },
+    "activitypub-20160128": {
+        "aliasOf": "activitypub10-20160128"
+    },
+    "activitypub-20160614": {
+        "aliasOf": "activitypub10-20160614"
+    },
+    "activitypub-20160823": {
+        "aliasOf": "activitypub10-20160823"
+    },
+    "activitypub-20160913": {
+        "aliasOf": "activitypub10-20160913"
+    },
+    "activitypub-20161004": {
+        "aliasOf": "activitypub10-20161004"
+    },
+    "activitypub-20161102": {
+        "aliasOf": "activitypub10-20161102"
+    },
+    "activitypub-20161117": {
+        "aliasOf": "activitypub10-20161117"
+    },
+    "activitypub-20170413": {
+        "aliasOf": "activitypub10-20170413"
+    },
+    "activitypub-20170509": {
+        "aliasOf": "activitypub10-20170509"
+    },
+    "activitypub-20170822": {
+        "aliasOf": "activitypub10-20170822"
+    },
+    "activitypub-20170907": {
+        "aliasOf": "activitypub10-20170907"
+    },
+    "activitypub-20171102": {
+        "aliasOf": "activitypub10-20171102"
+    },
+    "activitypub-20171205": {
+        "aliasOf": "activitypub10-20171205"
+    },
+    "activitypub-20180123": {
+        "aliasOf": "activitypub10-20180123"
     },
     "activitystreams-core": {
         "authors": [
