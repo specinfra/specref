@@ -1675,7 +1675,9 @@
     "FIDO-PXP": {
         "title": "Proximity Exchange Protocol",
         "href": "https://fidoalliance.org/specs/hybrid/proximity-exchange-protocol-v1.0-wd-20260717.html",
-        "authors": ["David Waite"],
+        "authors": [
+            "David Waite"
+        ],
         "publisher": "FIDO Alliance",
         "status": "Working Draft",
         "rawDate": "2026-07-17"

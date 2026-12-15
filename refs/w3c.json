@@ -27126,218 +27126,6 @@
         },
         "repository": "https://github.com/w3c/wcag-act"
     },
-    "activitypub10": {
-        "authors": [
-            "Christopher Webber",
-            "Jessica Tallon"
-        ],
-        "href": "https://www.w3.org/TR/activitypub/",
-        "title": "ActivityPub",
-        "rawDate": "2018-01-23",
-        "status": "REC",
-        "publisher": "W3C",
-        "deliveredBy": [
-            "https://www.w3.org/Social/WG"
-        ],
-        "source": "https://api.w3.org/specifications/activitypub",
-        "versions": {
-            "20160128": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon",
-                    "Owen Shepherd"
-                ],
-                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160128/",
-                "title": "ActivityPub",
-                "rawDate": "2016-01-28",
-                "status": "FPWD",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20160128"
-            },
-            "20160614": {
-                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160614/",
-                "title": "ActivityPub",
-                "rawDate": "2016-06-14",
-                "status": "WD",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20160614"
-            },
-            "20160823": {
-                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160823/",
-                "title": "ActivityPub",
-                "rawDate": "2016-08-23",
-                "status": "WD",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20160823"
-            },
-            "20160913": {
-                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160913/",
-                "title": "ActivityPub",
-                "rawDate": "2016-09-13",
-                "status": "WD",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20160913"
-            },
-            "20161004": {
-                "href": "https://www.w3.org/TR/2016/WD-activitypub-20161004/",
-                "title": "ActivityPub",
-                "rawDate": "2016-10-04",
-                "status": "WD",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20161004"
-            },
-            "20161102": {
-                "href": "https://www.w3.org/TR/2016/WD-activitypub-20161102/",
-                "title": "ActivityPub",
-                "rawDate": "2016-11-02",
-                "status": "WD",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20161102"
-            },
-            "20161117": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2016/CR-activitypub-20161117/",
-                "title": "ActivityPub",
-                "rawDate": "2016-11-17",
-                "status": "CR",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20161117"
-            },
-            "20170413": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170413/",
-                "title": "ActivityPub",
-                "rawDate": "2017-04-13",
-                "status": "CR",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20170413"
-            },
-            "20170509": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170509/",
-                "title": "ActivityPub",
-                "rawDate": "2017-05-09",
-                "status": "CR",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20170509"
-            },
-            "20170822": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170822/",
-                "title": "ActivityPub",
-                "rawDate": "2017-08-22",
-                "status": "CR",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20170822"
-            },
-            "20170907": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170907/",
-                "title": "ActivityPub",
-                "rawDate": "2017-09-07",
-                "status": "CR",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20170907"
-            },
-            "20171102": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2017/CR-activitypub-20171102/",
-                "title": "ActivityPub",
-                "rawDate": "2017-11-02",
-                "status": "CR",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20171102"
-            },
-            "20171205": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2017/PR-activitypub-20171205/",
-                "title": "ActivityPub",
-                "rawDate": "2017-12-05",
-                "status": "PR",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "source": "https://api.w3.org/specifications/activitypub/versions/20171205"
-            },
-            "20180123": {
-                "authors": [
-                    "Christopher Webber",
-                    "Jessica Tallon"
-                ],
-                "href": "https://www.w3.org/TR/2018/REC-activitypub-20180123/",
-                "title": "ActivityPub",
-                "rawDate": "2018-01-23",
-                "status": "REC",
-                "publisher": "W3C",
-                "deliveredBy": [
-                    "https://www.w3.org/Social/WG"
-                ],
-                "hasErrata": "https://www.w3.org/wiki/ActivityPub_errata",
-                "source": "https://api.w3.org/specifications/activitypub/versions/20180123"
-            }
-        },
-        "edDraft": "https://w3c.github.io/activitypub/",
-        "repository": "https://github.com/w3c/activitypub",
-        "hasErrata": "https://www.w3.org/wiki/ActivityPub_errata"
-    },
     "activitypub": {
         "aliasOf": "activitypub10",
         "isSeriesAlias": true
@@ -27383,6 +27171,250 @@
     },
     "activitypub-20180123": {
         "aliasOf": "activitypub10-20180123"
+    },
+    "activitypub10": {
+        "authors": [
+            "Christine Lemmer-Webber",
+            "Jessica Tallon"
+        ],
+        "href": "https://www.w3.org/TR/activitypub10/",
+        "title": "ActivityPub",
+        "rawDate": "2018-01-23",
+        "status": "REC",
+        "publisher": "W3C",
+        "deliveredBy": [
+            "https://www.w3.org/groups/wg/social/"
+        ],
+        "source": "https://api.w3.org/specifications/activitypub10",
+        "versions": {
+            "20160128": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon",
+                    "Owen Shepherd"
+                ],
+                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160128/",
+                "title": "ActivityPub",
+                "rawDate": "2016-01-28",
+                "status": "FPWD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20160128"
+            },
+            "20160614": {
+                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160614/",
+                "title": "ActivityPub",
+                "rawDate": "2016-06-14",
+                "status": "WD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20160614"
+            },
+            "20160823": {
+                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160823/",
+                "title": "ActivityPub",
+                "rawDate": "2016-08-23",
+                "status": "WD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20160823"
+            },
+            "20160913": {
+                "href": "https://www.w3.org/TR/2016/WD-activitypub-20160913/",
+                "title": "ActivityPub",
+                "rawDate": "2016-09-13",
+                "status": "WD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20160913"
+            },
+            "20161004": {
+                "href": "https://www.w3.org/TR/2016/WD-activitypub-20161004/",
+                "title": "ActivityPub",
+                "rawDate": "2016-10-04",
+                "status": "WD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20161004"
+            },
+            "20161102": {
+                "href": "https://www.w3.org/TR/2016/WD-activitypub-20161102/",
+                "title": "ActivityPub",
+                "rawDate": "2016-11-02",
+                "status": "WD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20161102"
+            },
+            "20161117": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2016/CR-activitypub-20161117/",
+                "title": "ActivityPub",
+                "rawDate": "2016-11-17",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20161117"
+            },
+            "20170413": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170413/",
+                "title": "ActivityPub",
+                "rawDate": "2017-04-13",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20170413"
+            },
+            "20170509": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170509/",
+                "title": "ActivityPub",
+                "rawDate": "2017-05-09",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20170509"
+            },
+            "20170822": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170822/",
+                "title": "ActivityPub",
+                "rawDate": "2017-08-22",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20170822"
+            },
+            "20170907": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2017/CR-activitypub-20170907/",
+                "title": "ActivityPub",
+                "rawDate": "2017-09-07",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20170907"
+            },
+            "20171102": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2017/CR-activitypub-20171102/",
+                "title": "ActivityPub",
+                "rawDate": "2017-11-02",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20171102"
+            },
+            "20171205": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2017/PR-activitypub-20171205/",
+                "title": "ActivityPub",
+                "rawDate": "2017-12-05",
+                "status": "PR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20171205"
+            },
+            "20180123": {
+                "authors": [
+                    "Christine Lemmer-Webber",
+                    "Jessica Tallon"
+                ],
+                "href": "https://www.w3.org/TR/2018/REC-activitypub-20180123/",
+                "title": "ActivityPub",
+                "rawDate": "2018-01-23",
+                "status": "REC",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "hasErrata": "https://www.w3.org/wiki/ActivityPub_errata",
+                "source": "https://api.w3.org/specifications/activitypub10/versions/20180123"
+            }
+        },
+        "edDraft": "https://w3c.github.io/activitypub/",
+        "repository": "https://github.com/w3c/activitypub",
+        "hasErrata": "https://www.w3.org/wiki/ActivityPub_errata"
+    },
+    "activitypub11": {
+        "rawDate": "2026-12-15",
+        "href": "https://www.w3.org/TR/activitypub11/",
+        "title": "ActivityPub",
+        "edDraft": "https://w3c.github.io/activitypub/",
+        "publisher": "W3C",
+        "source": "https://api.w3.org/specifications/activitypub11",
+        "versions": {
+            "20261210": {
+                "authors": [
+                    "Evan Prodromou"
+                ],
+                "href": "https://www.w3.org/TR/2026/WD-activitypub11-20261210/",
+                "title": "ActivityPub",
+                "rawDate": "2026-12-10",
+                "status": "FPWD",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/social/"
+                ],
+                "source": "https://api.w3.org/specifications/activitypub11/versions/20261210"
+            }
+        },
+        "status": "WD",
+        "authors": [
+            "Evan Prodromou"
+        ],
+        "deliveredBy": [
+            "https://www.w3.org/groups/wg/social/"
+        ],
+        "repository": "https://github.com/w3c/activitypub"
     },
     "activitystreams-core": {
         "authors": [
@@ -39860,7 +39892,7 @@
         "isSeriesAlias": true
     },
     "cbor-ld-10": {
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-14",
         "href": "https://www.w3.org/TR/cbor-ld-10/",
         "title": "CBOR-LD 1.0",
         "edDraft": "https://w3c.github.io/cbor-ld/",
@@ -67112,7 +67144,7 @@
         ],
         "href": "https://www.w3.org/TR/design-principles/",
         "title": "Web Platform Design Principles",
-        "rawDate": "2026-12-04",
+        "rawDate": "2026-12-12",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3ctag.github.io/design-principles/",
@@ -67707,6 +67739,36 @@
                     "https://www.w3.org/2001/tag/"
                 ],
                 "source": "https://api.w3.org/specifications/design-principles/versions/20261204"
+            },
+            "20261209": {
+                "authors": [
+                    "Brian Kardell",
+                    "Jeffrey Yasskin"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-design-principles-20261209/",
+                "title": "Web Platform Design Principles",
+                "rawDate": "2026-12-09",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/2001/tag/"
+                ],
+                "source": "https://api.w3.org/specifications/design-principles/versions/20261209"
+            },
+            "20261212": {
+                "authors": [
+                    "Brian Kardell",
+                    "Jeffrey Yasskin"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-design-principles-20261212/",
+                "title": "Web Platform Design Principles",
+                "rawDate": "2026-12-12",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/2001/tag/"
+                ],
+                "source": "https://api.w3.org/specifications/design-principles/versions/20261212"
             }
         },
         "repository": "https://github.com/w3ctag/design-principles"
@@ -72306,7 +72368,7 @@
         ],
         "href": "https://www.w3.org/TR/did-extensions-methods/",
         "title": "DID Methods",
-        "rawDate": "2026-11-17",
+        "rawDate": "2026-12-14",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/did-extensions/methods/",
@@ -72884,6 +72946,21 @@
                     "https://www.w3.org/groups/wg/did/"
                 ],
                 "source": "https://api.w3.org/specifications/did-extensions-methods/versions/20261117"
+            },
+            "20261214": {
+                "authors": [
+                    "Manu Sporny",
+                    "Markus Sabadello"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-did-extensions-methods-20261214/",
+                "title": "DID Methods",
+                "rawDate": "2026-12-14",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/did/"
+                ],
+                "source": "https://api.w3.org/specifications/did-extensions-methods/versions/20261214"
             }
         },
         "repository": "https://github.com/w3c/did-extensions"
@@ -78470,11 +78547,12 @@
             "Lars G. Svensson",
             "Rob Atkinson",
             "Nicholas Car",
-            "Yousouf Taghzouti"
+            "Yousouf Taghzouti",
+            "Herbert Van De Sompel"
         ],
         "href": "https://www.w3.org/TR/dx-prof-conneg/",
         "title": "Content Negotiation by Profile",
-        "rawDate": "2026-11-20",
+        "rawDate": "2026-12-14",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/dx-connegp/connegp/",
@@ -95283,7 +95361,7 @@
         ],
         "href": "https://www.w3.org/TR/event-timing/",
         "title": "Event Timing API",
-        "rawDate": "2026-11-13",
+        "rawDate": "2026-12-13",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/event-timing/",
@@ -103597,7 +103675,7 @@
         ],
         "href": "https://www.w3.org/TR/hani-lreq/",
         "title": "Chinese Script Resources",
-        "rawDate": "2026-03-20",
+        "rawDate": "2026-12-10",
         "status": "DNOTE",
         "publisher": "W3C",
         "edDraft": "https://www.w3.org/International/clreq/resources/",
@@ -120323,7 +120401,7 @@
         ],
         "href": "https://www.w3.org/TR/jpan-gap/",
         "title": "Japanese Gap Analysis",
-        "rawDate": "2026-12-02",
+        "rawDate": "2026-12-10",
         "status": "DNOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/jlreq/gap-analysis/",
@@ -122817,7 +122895,7 @@
         ],
         "href": "https://www.w3.org/TR/largest-contentful-paint/",
         "title": "Largest Contentful Paint",
-        "rawDate": "2026-12-03",
+        "rawDate": "2026-12-14",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/largest-contentful-paint/",
@@ -123493,7 +123571,7 @@
         ],
         "href": "https://www.w3.org/TR/latn-lreq/",
         "title": "Latin Script Resources",
-        "rawDate": "2026-03-20",
+        "rawDate": "2026-12-10",
         "status": "DNOTE",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/eurlreq/latn/",
@@ -125162,7 +125240,7 @@
         "isSeriesAlias": true
     },
     "lws-ucs": {
-        "rawDate": "2026-02-10",
+        "rawDate": "2026-12-14",
         "href": "https://www.w3.org/TR/lws-ucs/",
         "title": "Linked Web Storage Use Cases",
         "edDraft": "https://w3c.github.io/lws-ucs/",
@@ -125594,7 +125672,7 @@
         "isRetired": true
     },
     "lws10-core": {
-        "rawDate": "2026-12-03",
+        "rawDate": "2026-12-14",
         "href": "https://www.w3.org/TR/lws10-core/",
         "title": "Linked Web Storage Protocol 1.0",
         "edDraft": "https://w3c.github.io/lws-protocol/lws10-core/",
@@ -126756,7 +126834,7 @@
         ],
         "href": "https://www.w3.org/TR/mathml4/",
         "title": "Mathematical Markup Language (MathML) Version 4.0",
-        "rawDate": "2026-11-29",
+        "rawDate": "2026-12-10",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/mathml/",
@@ -131411,7 +131489,7 @@
                 "source": "https://api.w3.org/specifications/mediacapture-streams/versions/20251009"
             }
         },
-        "rawDate": "2026-11-19",
+        "rawDate": "2026-12-10",
         "source": "https://api.w3.org/specifications/mediacapture-streams",
         "edDraft": "https://w3c.github.io/mediacapture-main/",
         "repository": "https://github.com/w3c/mediacapture-main"
@@ -146218,12 +146296,12 @@
     },
     "paint-timing": {
         "authors": [
-            "Ian Clelland",
+            "Michal Mocny",
             "Noam Rosenthal"
         ],
         "href": "https://www.w3.org/TR/paint-timing/",
         "title": "Paint Timing",
-        "rawDate": "2026-10-14",
+        "rawDate": "2026-12-14",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/paint-timing/",
@@ -146479,7 +146557,7 @@
         "isSeriesAlias": true
     },
     "passkey-endpoints-1": {
-        "rawDate": "2026-01-14",
+        "rawDate": "2026-12-11",
         "href": "https://www.w3.org/TR/passkey-endpoints-1/",
         "title": "A Well-Known URL for Relying Party Passkey Endpoints",
         "edDraft": "https://w3c.github.io/webappsec-passkey-endpoints/",
@@ -167704,7 +167782,7 @@
         ],
         "href": "https://www.w3.org/TR/rdf12-semantics/",
         "title": "RDF 1.2 Semantics",
-        "rawDate": "2026-09-24",
+        "rawDate": "2026-12-10",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/rdf-semantics/spec/",
@@ -169892,7 +169970,7 @@
         ],
         "href": "https://www.w3.org/TR/rdf12-xml/",
         "title": "RDF 1.2 XML Syntax",
-        "rawDate": "2026-10-25",
+        "rawDate": "2026-12-10",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/rdf-xml/spec/",
@@ -171739,7 +171817,7 @@
         ],
         "href": "https://www.w3.org/TR/requestidlecallback/",
         "title": "requestIdleCallback()",
-        "rawDate": "2026-11-12",
+        "rawDate": "2026-12-11",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/requestidlecallback/",
@@ -172513,7 +172591,7 @@
         ],
         "href": "https://www.w3.org/TR/resource-timing/",
         "title": "Resource Timing",
-        "rawDate": "2026-11-30",
+        "rawDate": "2026-12-11",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/resource-timing/",
@@ -183892,7 +183970,7 @@
         ],
         "href": "https://www.w3.org/TR/service-workers/",
         "title": "Service Workers Nightly",
-        "rawDate": "2026-12-08",
+        "rawDate": "2026-12-11",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/ServiceWorker/",
@@ -186586,7 +186664,7 @@
         "repository": "https://github.com/w3c/data-shapes"
     },
     "shacl12-ui": {
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-10",
         "href": "https://www.w3.org/TR/shacl12-ui/",
         "title": "SHACL 1.2 User Interfaces",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-ui/",
@@ -191217,7 +191295,7 @@
         ],
         "href": "https://www.w3.org/TR/sparql12-query/",
         "title": "SPARQL 1.2 Query Language",
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-11",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/sparql-query/spec/",
@@ -193284,7 +193362,7 @@
         ],
         "href": "https://www.w3.org/TR/sparql12-results-json/",
         "title": "SPARQL 1.2 Query Results JSON Format",
-        "rawDate": "2026-12-09",
+        "rawDate": "2026-12-10",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/sparql-results-json/spec/",
@@ -193592,7 +193670,7 @@
         ],
         "href": "https://www.w3.org/TR/sparql12-results-xml/",
         "title": "SPARQL 1.2 Query Results XML Format",
-        "rawDate": "2026-11-19",
+        "rawDate": "2026-12-10",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/sparql-results-xml/spec/",
@@ -193812,7 +193890,7 @@
         "repository": "https://github.com/w3c/sparql-results-xml"
     },
     "sparql12-rl": {
-        "rawDate": "2026-12-07",
+        "rawDate": "2026-12-14",
         "href": "https://www.w3.org/TR/sparql12-rl/",
         "title": "SPARQL 1.2 RL",
         "edDraft": "https://w3c.github.io/data-shapes/sparql12-rl/",
@@ -207572,7 +207650,7 @@
         "repository": "https://github.com/w3c/vc-data-integrity"
     },
     "vc-data-integrity-1.1": {
-        "rawDate": "2026-12-07",
+        "rawDate": "2026-12-11",
         "href": "https://www.w3.org/TR/vc-data-integrity-1.1/",
         "title": "Verifiable Credential Data Integrity 1.1",
         "edDraft": "https://w3c.github.io/vc-data-integrity/",
@@ -210994,7 +211072,7 @@
         "repository": "https://github.com/w3c/vc-data-model"
     },
     "vc-data-model-2.1": {
-        "rawDate": "2026-11-29",
+        "rawDate": "2026-12-13",
         "href": "https://www.w3.org/TR/vc-data-model-2.1/",
         "title": "Verifiable Credentials Data Model v2.1",
         "edDraft": "https://w3c.github.io/vc-data-model/",
@@ -212808,7 +212886,7 @@
         "repository": "https://github.com/w3c/vc-di-ecdsa"
     },
     "vc-di-ecdsa-1.1": {
-        "rawDate": "2026-12-07",
+        "rawDate": "2026-12-14",
         "href": "https://www.w3.org/TR/vc-di-ecdsa-1.1/",
         "title": "Data Integrity ECDSA Cryptosuites v1.1",
         "edDraft": "https://w3c.github.io/vc-di-ecdsa/",
@@ -213691,7 +213769,7 @@
         "repository": "https://github.com/w3c/vc-di-eddsa"
     },
     "vc-di-eddsa-1.1": {
-        "rawDate": "2026-12-07",
+        "rawDate": "2026-12-15",
         "href": "https://www.w3.org/TR/vc-di-eddsa-1.1/",
         "title": "Data Integrity EdDSA Cryptosuites v1.1",
         "edDraft": "https://w3c.github.io/vc-di-eddsa/",
@@ -216801,7 +216879,7 @@
         "repository": "https://github.com/w3c/vc-recognized-entities"
     },
     "vc-render-method": {
-        "rawDate": "2026-12-01",
+        "rawDate": "2026-12-15",
         "href": "https://www.w3.org/TR/vc-render-method/",
         "title": "Verifiable Credential Rendering Methods v1.0",
         "edDraft": "https://w3c.github.io/vc-render-method/",
@@ -217071,7 +217149,7 @@
         "isSeriesAlias": true
     },
     "vcalm-1.0": {
-        "rawDate": "2026-12-07",
+        "rawDate": "2026-12-14",
         "href": "https://www.w3.org/TR/vcalm-1.0/",
         "title": "VCALM v1.0",
         "edDraft": "https://w3c.github.io/vcalm/",
@@ -222899,7 +222977,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-core-2/",
         "title": "WebAssembly Core Specification",
-        "rawDate": "2026-12-08",
+        "rawDate": "2026-12-11",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/core/bikeshed/",
@@ -224020,7 +224098,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-js-api-2/",
         "title": "WebAssembly JavaScript Interface",
-        "rawDate": "2026-12-08",
+        "rawDate": "2026-12-11",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/js-api/",
@@ -225482,7 +225560,7 @@
         ],
         "href": "https://www.w3.org/TR/wasm-web-api-2/",
         "title": "WebAssembly Web API",
-        "rawDate": "2026-12-08",
+        "rawDate": "2026-12-11",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://webassembly.github.io/spec/web-api/",
@@ -229677,7 +229755,7 @@
         "hasErrata": "https://github.com/w3c/web-share/labels/errata"
     },
     "web-sustainability-guidelines": {
-        "rawDate": "2026-12-08",
+        "rawDate": "2026-12-14",
         "href": "https://www.w3.org/TR/web-sustainability-guidelines/",
         "title": "Web Sustainability Guidelines (WSG)",
         "edDraft": "https://w3c.github.io/sustainableweb-wsg/",
@@ -230190,9 +230268,24 @@
                     "https://www.w3.org/groups/ig/sustainableweb/"
                 ],
                 "source": "https://api.w3.org/specifications/web-sustainability-guidelines/versions/20260924"
+            },
+            "20261214": {
+                "authors": [
+                    "Alexander Dawson",
+                    "Rose Newell"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-web-sustainability-guidelines-20261214/",
+                "title": "Web Sustainability Guidelines (WSG)",
+                "rawDate": "2026-12-14",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/ig/sustainableweb/"
+                ],
+                "source": "https://api.w3.org/specifications/web-sustainability-guidelines/versions/20261214"
             }
         },
-        "status": "DNOTE",
+        "status": "NOTE",
         "authors": [
             "Alexander Dawson",
             "Rose Newell"
@@ -256974,7 +257067,7 @@
         ],
         "href": "https://www.w3.org/TR/webdriver-bidi/",
         "title": "WebDriver BiDi",
-        "rawDate": "2026-11-26",
+        "rawDate": "2026-12-11",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/webdriver-bidi/",
@@ -274573,13 +274666,12 @@
     },
     "webrtc-stats": {
         "authors": [
-            "Harald Alvestrand",
             "Varun Singh",
             "Henrik Boström"
         ],
         "href": "https://www.w3.org/TR/webrtc-stats/",
         "title": "Identifiers for WebRTC's Statistics API",
-        "rawDate": "2025-09-25",
+        "rawDate": "2026-12-10",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/webrtc-stats/",
@@ -280509,7 +280601,7 @@
         ],
         "href": "https://www.w3.org/TR/window-management/",
         "title": "Window Management",
-        "rawDate": "2026-11-10",
+        "rawDate": "2026-12-11",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/window-management/",

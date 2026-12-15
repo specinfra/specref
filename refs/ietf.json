@@ -4125,6 +4125,25 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10096": {
+        "rfcNumber": "RFC10096",
+        "href": "https://www.rfc-editor.org/info/rfc10096/",
+        "title": "A YANG Data Model for the Virtual Router Redundancy Protocol (VRRP)",
+        "authors": [
+            "A. Lindem, Ed.",
+            "X. Liu",
+            "A. Kyparlis",
+            "R. Parikh",
+            "M. Zhang"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "obsoletes": [
+            "RFC8347"
+        ],
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10097": {
         "rfcNumber": "RFC10097",
         "href": "https://www.rfc-editor.org/info/rfc10097/",
@@ -4207,6 +4226,21 @@
         ],
         "rawDate": "2026-11",
         "status": "Best Current Practice",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
+    "rfc10107": {
+        "rfcNumber": "RFC10107",
+        "href": "https://www.rfc-editor.org/info/rfc10107/",
+        "title": "Text in RFCs",
+        "authors": [
+            "P. Hoffman"
+        ],
+        "rawDate": "2026-12",
+        "status": "Informational",
+        "obsoletes": [
+            "RFC7997"
+        ],
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -4465,6 +4499,7 @@
         ],
         "rawDate": "1987-10",
         "status": "Unknown",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc1027",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -4540,6 +4575,7 @@
         ],
         "rawDate": "1987-11",
         "status": "Unknown",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc1032",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -102813,6 +102849,7 @@
         "obsoletes": [
             "RFC6195"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc6895",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -121693,6 +121730,9 @@
         "updatedBy": [
             "RFC9920"
         ],
+        "obsoletedBy": [
+            "RFC10107"
+        ],
         "updates": [
             "RFC7322"
         ],
@@ -127834,6 +127874,9 @@
         ],
         "rawDate": "2018-03",
         "status": "Proposed Standard",
+        "obsoletedBy": [
+            "RFC10096"
+        ],
         "hasErrata": "https://www.rfc-editor.org/errata/rfc8347",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
@@ -133923,6 +133966,7 @@
         ],
         "rawDate": "2020-01",
         "status": "Informational",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc8701",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -147017,6 +147061,7 @@
         ],
         "rawDate": "2023-11",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9460",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -149524,6 +149569,7 @@
             "RFC9756",
             "RFC9933"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9603",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -155880,6 +155926,7 @@
         "obsoletes": [
             "RFC8773"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9973",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
