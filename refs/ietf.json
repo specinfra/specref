@@ -4013,6 +4013,20 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10085": {
+        "rfcNumber": "RFC10085",
+        "href": "https://www.rfc-editor.org/info/rfc10085/",
+        "title": "BGP Flow Specification Redirect-to-IP Action",
+        "authors": [
+            "J. Haas",
+            "W. Henderickx",
+            "A. Simpson"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10086": {
         "rfcNumber": "RFC10086",
         "href": "https://www.rfc-editor.org/info/rfc10086/",
@@ -4109,6 +4123,24 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10093": {
+        "rfcNumber": "RFC10093",
+        "href": "https://www.rfc-editor.org/info/rfc10093/",
+        "title": "BGP Next Hop-Dependent Characteristics Attribute",
+        "authors": [
+            "B. Decraene, Ed.",
+            "K. Kompella",
+            "S. Krier",
+            "S. Mohanty",
+            "J. Scudder, Ed.",
+            "K. Wang",
+            "B. Wen"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10094": {
         "rfcNumber": "RFC10094",
         "href": "https://www.rfc-editor.org/info/rfc10094/",
@@ -4177,6 +4209,7 @@
             "RFC8040",
             "RFC8526"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc10099",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -156262,6 +156295,7 @@
         "updates": [
             "RFC9789"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9994",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },

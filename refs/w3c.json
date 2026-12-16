@@ -67144,7 +67144,7 @@
         ],
         "href": "https://www.w3.org/TR/design-principles/",
         "title": "Web Platform Design Principles",
-        "rawDate": "2026-12-12",
+        "rawDate": "2026-12-16",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3ctag.github.io/design-principles/",
@@ -67769,6 +67769,21 @@
                     "https://www.w3.org/2001/tag/"
                 ],
                 "source": "https://api.w3.org/specifications/design-principles/versions/20261212"
+            },
+            "20261216": {
+                "authors": [
+                    "Brian Kardell",
+                    "Jeffrey Yasskin"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-design-principles-20261216/",
+                "title": "Web Platform Design Principles",
+                "rawDate": "2026-12-16",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/2001/tag/"
+                ],
+                "source": "https://api.w3.org/specifications/design-principles/versions/20261216"
             }
         },
         "repository": "https://github.com/w3ctag/design-principles"
@@ -69207,7 +69222,7 @@
         "isSeriesAlias": true
     },
     "did-1.1": {
-        "rawDate": "2026-03-05",
+        "rawDate": "2026-12-16",
         "href": "https://www.w3.org/TR/did-1.1/",
         "title": "Decentralized Identifiers (DIDs) v1.1",
         "edDraft": "https://w3c.github.io/did/",
@@ -69455,7 +69470,7 @@
                 "source": "https://api.w3.org/specifications/did-1.1/versions/20260305"
             }
         },
-        "status": "CR",
+        "status": "CRD",
         "authors": [
             "Manu Sporny",
             "Dmitri Zagidulin"
@@ -146316,7 +146331,7 @@
         ],
         "href": "https://www.w3.org/TR/paint-timing/",
         "title": "Paint Timing",
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-16",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/paint-timing/",
@@ -199043,7 +199058,7 @@
         "repository": "https://github.com/w3c/threat-model-web"
     },
     "threat-modeling-guide": {
-        "rawDate": "2026-06-23",
+        "rawDate": "2026-12-16",
         "href": "https://www.w3.org/TR/threat-modeling-guide/",
         "title": "Threat Modeling Guide",
         "edDraft": "https://w3c.github.io/threat-modeling-guide/",
@@ -207665,7 +207680,7 @@
         "repository": "https://github.com/w3c/vc-data-integrity"
     },
     "vc-data-integrity-1.1": {
-        "rawDate": "2026-12-11",
+        "rawDate": "2026-12-16",
         "href": "https://www.w3.org/TR/vc-data-integrity-1.1/",
         "title": "Verifiable Credential Data Integrity 1.1",
         "edDraft": "https://w3c.github.io/vc-data-integrity/",
@@ -211357,7 +211372,7 @@
     "vc-di-bbs": {
         "href": "https://www.w3.org/TR/vc-di-bbs/",
         "title": "Data Integrity BBS Cryptosuites v1.0",
-        "rawDate": "2026-09-10",
+        "rawDate": "2026-12-16",
         "status": "CRD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/vc-di-bbs/",
@@ -256619,9 +256634,9 @@
         "isSeriesAlias": true
     },
     "webcrypto-2": {
-        "rawDate": "2025-04-22",
+        "rawDate": "2026-12-16",
         "href": "https://www.w3.org/TR/webcrypto-2/",
-        "title": "Web Cryptography Level 2",
+        "title": "Web Cryptography API Level 2",
         "edDraft": "https://w3c.github.io/webcrypto/",
         "publisher": "W3C",
         "source": "https://api.w3.org/specifications/webcrypto-2",
@@ -256641,7 +256656,7 @@
                 "source": "https://api.w3.org/specifications/webcrypto-2/versions/20250422"
             }
         },
-        "status": "FPWD",
+        "status": "WD",
         "authors": [
             "Daniel Huigens"
         ],
