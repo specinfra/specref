@@ -126864,7 +126864,7 @@
         ],
         "href": "https://www.w3.org/TR/mathml4/",
         "title": "Mathematical Markup Language (MathML) Version 4.0",
-        "rawDate": "2026-12-10",
+        "rawDate": "2026-12-17",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/mathml/",
@@ -141640,7 +141640,7 @@
         ],
         "href": "https://www.w3.org/TR/openscreen-network/",
         "title": "Open Screen Network Protocol",
-        "rawDate": "2026-12-08",
+        "rawDate": "2026-12-17",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/openscreenprotocol/network.html",
@@ -141707,6 +141707,7 @@
             }
         },
         "repository": "https://github.com/w3c/openscreenprotocol",
+        "isRetired": true,
         "obsoletes": [
             "openscreenprotocol"
         ]
@@ -184891,7 +184892,7 @@
         "isSeriesAlias": true
     },
     "shacl12-core": {
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-17",
         "href": "https://www.w3.org/TR/shacl12-core/",
         "title": "SHACL 1.2 Core",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-core/",
@@ -186694,7 +186695,7 @@
         "repository": "https://github.com/w3c/data-shapes"
     },
     "shacl12-ui": {
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-17",
         "href": "https://www.w3.org/TR/shacl12-ui/",
         "title": "SHACL 1.2 User Interfaces",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-ui/",
@@ -216743,7 +216744,7 @@
         "aliasOf": "vc-overview-1.0-20260618"
     },
     "vc-recognized-entities-1.0": {
-        "rawDate": "2026-12-09",
+        "rawDate": "2026-12-17",
         "href": "https://www.w3.org/TR/vc-recognized-entities-1.0/",
         "title": "Recognized Entities v1.0",
         "edDraft": "https://w3c.github.io/vc-recognized-entities/",
@@ -216861,9 +216862,23 @@
                     "https://www.w3.org/groups/wg/vc/"
                 ],
                 "source": "https://api.w3.org/specifications/vc-recognized-entities-1.0/versions/20260906"
+            },
+            "20261217": {
+                "authors": [
+                    "Manu Sporny"
+                ],
+                "href": "https://www.w3.org/TR/2026/CR-vc-recognized-entities-1.0-20261217/",
+                "title": "Recognized Entities v1.0",
+                "rawDate": "2026-12-17",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/vc/"
+                ],
+                "source": "https://api.w3.org/specifications/vc-recognized-entities-1.0/versions/20261217"
             }
         },
-        "status": "WD",
+        "status": "CR",
         "authors": [
             "Manu Sporny"
         ],
@@ -257097,7 +257112,7 @@
         ],
         "href": "https://www.w3.org/TR/webdriver-bidi/",
         "title": "WebDriver BiDi",
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-17",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/webdriver-bidi/",
