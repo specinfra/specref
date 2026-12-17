@@ -55478,7 +55478,7 @@
         "isSeriesAlias": true
     },
     "css-image-animation-1": {
-        "rawDate": "2026-11-16",
+        "rawDate": "2026-12-17",
         "href": "https://www.w3.org/TR/css-image-animation-1/",
         "title": "CSS Image Animation Module Level 1",
         "edDraft": "https://drafts.csswg.org/css-image-animation-1/",
@@ -89422,7 +89422,7 @@
         "isSeriesAlias": true
     },
     "epub-anno-10": {
-        "rawDate": "2026-10-15",
+        "rawDate": "2026-12-17",
         "href": "https://www.w3.org/TR/epub-anno-10/",
         "title": "EPUB Annotations 1.0",
         "edDraft": "https://w3c.github.io/epub-specs/epub34/annotations/",
@@ -146332,7 +146332,7 @@
         ],
         "href": "https://www.w3.org/TR/paint-timing/",
         "title": "Paint Timing",
-        "rawDate": "2026-12-16",
+        "rawDate": "2026-12-17",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/paint-timing/",
