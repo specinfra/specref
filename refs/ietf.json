@@ -4123,6 +4123,23 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10092": {
+        "rfcNumber": "RFC10092",
+        "href": "https://www.rfc-editor.org/info/rfc10092/",
+        "title": "OAuth Identity and Authorization Chaining Across Domains",
+        "authors": [
+            "A. Schwenkschuster",
+            "P. Kasselman",
+            "K. Burgin",
+            "M. Jenkins",
+            "B. Campbell",
+            "A. Parecki"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10093": {
         "rfcNumber": "RFC10093",
         "href": "https://www.rfc-editor.org/info/rfc10093/",
@@ -4245,6 +4262,22 @@
         "obsoletes": [
             "RFC990"
         ],
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
+    "rfc10101": {
+        "rfcNumber": "RFC10101",
+        "href": "https://www.rfc-editor.org/info/rfc10101/",
+        "title": "Virtual Private Network (VPN) Prefix Outbound Route Filter (ORF) for BGP-4",
+        "authors": [
+            "W. Wang",
+            "A. Wang",
+            "H. Wang",
+            "G. Mishra",
+            "J. Dong"
+        ],
+        "rawDate": "2026-12",
+        "status": "Experimental",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
