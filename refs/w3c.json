@@ -51358,7 +51358,7 @@
         ],
         "href": "https://www.w3.org/TR/css-color-5/",
         "title": "CSS Color Module Level 5",
-        "rawDate": "2026-12-04",
+        "rawDate": "2026-12-18",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://drafts.csswg.org/css-color-5/",
@@ -84745,7 +84745,7 @@
         "repository": "https://github.com/w3c/epub-specs"
     },
     "epub-34": {
-        "rawDate": "2026-12-03",
+        "rawDate": "2026-12-18",
         "href": "https://www.w3.org/TR/epub-34/",
         "title": "EPUB 3.4",
         "edDraft": "https://w3c.github.io/epub-specs/epub34/authoring/",
@@ -126865,7 +126865,7 @@
         ],
         "href": "https://www.w3.org/TR/mathml4/",
         "title": "Mathematical Markup Language (MathML) Version 4.0",
-        "rawDate": "2026-12-17",
+        "rawDate": "2026-12-18",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/mathml/",
@@ -185832,7 +185832,7 @@
         "repository": "https://github.com/w3c/data-shapes"
     },
     "shacl12-inference-rules": {
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-18",
         "href": "https://www.w3.org/TR/shacl12-inference-rules/",
         "title": "SHACL 1.2 Inference Rules",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-inference-rules/",
@@ -279122,7 +279122,7 @@
         ],
         "href": "https://www.w3.org/TR/webxrlayers-1/",
         "title": "WebXR Layers API Level 1",
-        "rawDate": "2026-12-16",
+        "rawDate": "2026-12-18",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://immersive-web.github.io/layers/",
