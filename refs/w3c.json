@@ -27385,7 +27385,7 @@
         "hasErrata": "https://www.w3.org/wiki/ActivityPub_errata"
     },
     "activitypub11": {
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-18",
         "href": "https://www.w3.org/TR/activitypub11/",
         "title": "ActivityPub",
         "edDraft": "https://w3c.github.io/activitypub/",
