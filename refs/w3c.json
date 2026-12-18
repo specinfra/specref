@@ -125702,7 +125702,7 @@
         "isRetired": true
     },
     "lws10-core": {
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-18",
         "href": "https://www.w3.org/TR/lws10-core/",
         "title": "Linked Web Storage Protocol 1.0",
         "edDraft": "https://w3c.github.io/lws-protocol/lws10-core/",
