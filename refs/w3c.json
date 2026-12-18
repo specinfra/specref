@@ -122921,11 +122921,12 @@
     },
     "largest-contentful-paint": {
         "authors": [
-            "Yoav Weiss"
+            "Yoav Weiss",
+            "Michal Mocny"
         ],
         "href": "https://www.w3.org/TR/largest-contentful-paint/",
         "title": "Largest Contentful Paint",
-        "rawDate": "2026-12-15",
+        "rawDate": "2026-12-18",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/largest-contentful-paint/",
@@ -166105,7 +166106,7 @@
         ],
         "href": "https://www.w3.org/TR/rdf12-n-quads/",
         "title": "RDF 1.2 N-Quads",
-        "rawDate": "2026-12-17",
+        "rawDate": "2026-12-18",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/rdf-n-quads/spec/",
@@ -169070,7 +169071,7 @@
         ],
         "href": "https://www.w3.org/TR/rdf12-turtle/",
         "title": "RDF 1.2 Turtle",
-        "rawDate": "2026-11-11",
+        "rawDate": "2026-12-18",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/rdf-turtle/spec/",
