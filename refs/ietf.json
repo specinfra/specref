@@ -4174,6 +4174,20 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10095": {
+        "rfcNumber": "RFC10095",
+        "href": "https://www.rfc-editor.org/info/rfc10095/",
+        "title": "Protecting Credentials with HTTP APIs",
+        "authors": [
+            "R. Salz",
+            "M. Bishop",
+            "M. Kleidl"
+        ],
+        "rawDate": "2026-12",
+        "status": "Best Current Practice",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10096": {
         "rfcNumber": "RFC10096",
         "href": "https://www.rfc-editor.org/info/rfc10096/",

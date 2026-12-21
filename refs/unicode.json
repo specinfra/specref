@@ -465,5 +465,15 @@
         "rawDate": "2026-09-14",
         "status": "Unicode Technical Standard #58",
         "publisher": "Unicode Consortium"
+    },
+    "UTS61": {
+        "authors": [
+            "Robin Leroy"
+        ],
+        "href": "https://www.unicode.org/reports/tr61/tr61-3.html",
+        "title": "Unicode Set Notation",
+        "rawDate": "2026-12-16",
+        "status": "Unicode Technical Standard #61",
+        "publisher": "Unicode Consortium"
     }
 }
