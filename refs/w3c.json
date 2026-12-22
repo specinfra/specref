@@ -67144,7 +67144,7 @@
         ],
         "href": "https://www.w3.org/TR/design-principles/",
         "title": "Web Platform Design Principles",
-        "rawDate": "2026-12-16",
+        "rawDate": "2026-12-21",
         "status": "NOTE",
         "publisher": "W3C",
         "edDraft": "https://w3ctag.github.io/design-principles/",
@@ -67784,6 +67784,21 @@
                     "https://www.w3.org/2001/tag/"
                 ],
                 "source": "https://api.w3.org/specifications/design-principles/versions/20261216"
+            },
+            "20261221": {
+                "authors": [
+                    "Brian Kardell",
+                    "Jeffrey Yasskin"
+                ],
+                "href": "https://www.w3.org/TR/2026/NOTE-design-principles-20261221/",
+                "title": "Web Platform Design Principles",
+                "rawDate": "2026-12-21",
+                "status": "NOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/2001/tag/"
+                ],
+                "source": "https://api.w3.org/specifications/design-principles/versions/20261221"
             }
         },
         "repository": "https://github.com/w3ctag/design-principles"
@@ -166720,13 +166735,13 @@
     },
     "rdf12-n-triples": {
         "authors": [
-            "Gregg Kellogg",
-            "Dominik Tomaszuk"
+            "Dominik Tomaszuk",
+            "Gregg Kellogg"
         ],
         "href": "https://www.w3.org/TR/rdf12-n-triples/",
         "title": "RDF 1.2 N-Triples",
-        "rawDate": "2026-12-16",
-        "status": "WD",
+        "rawDate": "2026-12-22",
+        "status": "CR",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/rdf-n-triples/spec/",
         "deliveredBy": [
@@ -167378,6 +167393,21 @@
                     "https://www.w3.org/groups/wg/rdf-star/"
                 ],
                 "source": "https://api.w3.org/specifications/rdf12-n-triples/versions/20260924"
+            },
+            "20261222": {
+                "authors": [
+                    "Dominik Tomaszuk",
+                    "Gregg Kellogg"
+                ],
+                "href": "https://www.w3.org/TR/2026/CR-rdf12-n-triples-20261222/",
+                "title": "RDF 1.2 N-Triples",
+                "rawDate": "2026-12-22",
+                "status": "CR",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/rdf-star/"
+                ],
+                "source": "https://api.w3.org/specifications/rdf12-n-triples/versions/20261222"
             }
         },
         "repository": "https://github.com/w3c/rdf-n-triples"
@@ -191068,7 +191098,7 @@
         ],
         "href": "https://www.w3.org/TR/sparql12-protocol/",
         "title": "SPARQL 1.2 Protocol",
-        "rawDate": "2026-11-20",
+        "rawDate": "2026-12-21",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/sparql-protocol/spec/",
@@ -191327,7 +191357,7 @@
         ],
         "href": "https://www.w3.org/TR/sparql12-query/",
         "title": "SPARQL 1.2 Query Language",
-        "rawDate": "2026-12-20",
+        "rawDate": "2026-12-22",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/sparql-query/spec/",
@@ -193922,7 +193952,7 @@
         "repository": "https://github.com/w3c/sparql-results-xml"
     },
     "sparql12-rl": {
-        "rawDate": "2026-12-14",
+        "rawDate": "2026-12-22",
         "href": "https://www.w3.org/TR/sparql12-rl/",
         "title": "SPARQL 1.2 RL",
         "edDraft": "https://w3c.github.io/data-shapes/sparql12-rl/",
@@ -260317,7 +260347,7 @@
         ],
         "href": "https://www.w3.org/TR/webdriver2/",
         "title": "WebDriver",
-        "rawDate": "2026-12-21",
+        "rawDate": "2026-12-22",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/webdriver/",
@@ -305732,6 +305762,32 @@
             "Anatoly Scherbakov",
             "Gregg Kellogg"
         ],
+        "deliveredBy": [
+            "https://www.w3.org/groups/wg/json-ld/"
+        ],
+        "repository": "https://github.com/w3c/yaml-ld"
+    },
+    "yaml-ld-extended-profile": {
+        "rawDate": "2026-12-22",
+        "href": "https://www.w3.org/TR/yaml-ld-extended-profile/",
+        "title": "YAML-LD Extended Profile",
+        "edDraft": "https://w3c.github.io/yaml-ld/extended-profile/",
+        "publisher": "W3C",
+        "source": "https://api.w3.org/specifications/yaml-ld-extended-profile",
+        "versions": {
+            "20261222": {
+                "href": "https://www.w3.org/TR/2026/DNOTE-yaml-ld-extended-profile-20261222/",
+                "title": "YAML-LD Extended Profile",
+                "rawDate": "2026-12-22",
+                "status": "DNOTE",
+                "publisher": "W3C",
+                "deliveredBy": [
+                    "https://www.w3.org/groups/wg/json-ld/"
+                ],
+                "source": "https://api.w3.org/specifications/yaml-ld-extended-profile/versions/20261222"
+            }
+        },
+        "status": "DNOTE",
         "deliveredBy": [
             "https://www.w3.org/groups/wg/json-ld/"
         ],
