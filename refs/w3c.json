@@ -126880,7 +126880,7 @@
         ],
         "href": "https://www.w3.org/TR/mathml4/",
         "title": "Mathematical Markup Language (MathML) Version 4.0",
-        "rawDate": "2026-12-18",
+        "rawDate": "2026-12-22",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/mathml/",
@@ -151206,7 +151206,7 @@
         ],
         "href": "https://www.w3.org/TR/permissions-policy-1/",
         "title": "Permissions Policy",
-        "rawDate": "2026-10-26",
+        "rawDate": "2026-12-22",
         "status": "WD",
         "publisher": "W3C",
         "edDraft": "https://w3c.github.io/webappsec-permissions-policy/",
@@ -186726,7 +186726,7 @@
         "repository": "https://github.com/w3c/data-shapes"
     },
     "shacl12-ui": {
-        "rawDate": "2026-12-17",
+        "rawDate": "2026-12-22",
         "href": "https://www.w3.org/TR/shacl12-ui/",
         "title": "SHACL 1.2 User Interfaces",
         "edDraft": "https://w3c.github.io/data-shapes/shacl12-ui/",
