@@ -4204,6 +4204,7 @@
         "obsoletes": [
             "RFC8347"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc10096",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -104425,6 +104426,7 @@
         "updates": [
             "RFC5831"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc6986",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -137368,6 +137370,7 @@
         ],
         "rawDate": "2020-11",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc8896",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -150216,6 +150219,7 @@
         ],
         "rawDate": "2024-10",
         "status": "Proposed Standard",
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9635",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
@@ -156288,6 +156292,7 @@
         "obsoletes": [
             "RFC7489"
         ],
+        "hasErrata": "https://www.rfc-editor.org/errata/rfc9990",
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
