@@ -4309,6 +4309,20 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10103": {
+        "rfcNumber": "RFC10103",
+        "href": "https://www.rfc-editor.org/info/rfc10103/",
+        "title": "Supply Chain Integrity, Transparency, and Trust (SCITT) Reference APIs",
+        "authors": [
+            "H. Birkholz",
+            "J. Geater",
+            "A. Delignat-Lavaud"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10107": {
         "rfcNumber": "RFC10107",
         "href": "https://www.rfc-editor.org/info/rfc10107/",
