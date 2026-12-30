@@ -4279,6 +4279,20 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10100": {
+        "rfcNumber": "RFC10100",
+        "href": "https://www.rfc-editor.org/info/rfc10100/",
+        "title": "Token Status List (TSL)",
+        "authors": [
+            "T. Looker",
+            "P. Bastian",
+            "C. Bormann"
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10101": {
         "rfcNumber": "RFC10101",
         "href": "https://www.rfc-editor.org/info/rfc10101/",
