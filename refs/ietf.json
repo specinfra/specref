@@ -3263,6 +3263,23 @@
         "publisher": "IETF",
         "source": "https://www.ietf.org/rfc/rfc-index.xml"
     },
+    "rfc10025": {
+        "rfcNumber": "RFC10025",
+        "href": "https://www.rfc-editor.org/info/rfc10025/",
+        "title": "Cookies: HTTP State Management Mechanism",
+        "authors": [
+            "S. Bingler, Ed.",
+            "M. West, Ed.",
+            "J. Wilander, Ed."
+        ],
+        "rawDate": "2026-12",
+        "status": "Proposed Standard",
+        "obsoletes": [
+            "RFC6265"
+        ],
+        "publisher": "IETF",
+        "source": "https://www.ietf.org/rfc/rfc-index.xml"
+    },
     "rfc10026": {
         "rfcNumber": "RFC10026",
         "href": "https://www.rfc-editor.org/info/rfc10026/",
@@ -92581,6 +92598,9 @@
         ],
         "rawDate": "2011-04",
         "status": "Proposed Standard",
+        "obsoletedBy": [
+            "RFC10025"
+        ],
         "obsoletes": [
             "RFC2965"
         ],
